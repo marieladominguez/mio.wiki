@@ -6,3 +6,5 @@
 * [Google](https://www.google.com/webhp?source=search_app)
 
 **Paginas**
+* [Randon-Page-2](https://github.com/marieladominguez/mio/wiki/Randon-Page-2)
+* [Hogar](https://github.com/marieladominguez/mio/wiki/Home)
