@@ -10,5 +10,5 @@
 * [Hogar](https://github.com/marieladominguez/mio/wiki/Home)
 * [Esta es otra](https://github.com/marieladominguez/mio/wiki/Esta-es-otra)
 
-**Manual**
+**Descargar pdf**
 * [igna.pdf](https://github.com/marieladominguez/mio/files/4377985/igna.pdf)
